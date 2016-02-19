@@ -22,6 +22,8 @@ Or maybe you want to start new interesting project?
 Don't build an applications from scratch! 
 Save your time by making useful alias using this seed.
 
+in your `.bashrc` file
+
 ```bash
 new-project = git clone git@github.com:rendfall/new-project.git $1
 ```
